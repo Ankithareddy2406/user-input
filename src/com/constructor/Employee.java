@@ -1,17 +1,16 @@
 package com.constructor;
-
 public class Employee {
-	int empid;
+    int empid;
 	String name;
 	String designation;
 	double salary;
 	int performanceRating;
-	Employee(int Employeeid,String Employeename,String Currentdesignation,double Employeesalary,int Ratingoutof5){
+	Employee(int Employeeid,String Employeename,String Currentdesignation,double Employeesalary,int Rating){
 		empid=Employeeid;
 		name=Employeename;
 		designation=Currentdesignation;
 		salary=Employeesalary;
-		performanceRating=Ratingoutof5;
+		performanceRating=Rating;
 		
 	}
 	public void setdesignation(String Currentdesignation) {
@@ -37,12 +36,7 @@ public class Employee {
 		}
 		
       public void promoteEmployee() {
-    	  System.out.println("*****Before Promotion*****");
-    	  System.out.println("EmployeeID:"+empid);
-    	  System.out.println("Name:"+name);
-    	  System.out.println("Designation:"+designation);
-    	  System.out.println("Salary$:"+salary);
-    	  System.out.println("Performance Rating:"+performanceRating);
+    	  
     	 
     	  
     	  if(performanceRating>=4) {
@@ -53,10 +47,7 @@ public class Employee {
     	  else {
     		  System.out.println("Employee not promoted");
     	  }
-    	  System.out.println("*****After Promotion*****");
-    	  System.out.println("New Designation:"+designation);
-    	  System.out.println("Developer updated");
-          System.out.println("Salary$:salary");
+    	  
     	  
       }
 }
